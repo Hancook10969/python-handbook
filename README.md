@@ -5,7 +5,7 @@ Guía de referencia personal sobre fundamentos de Python: apuntes estructurados,
 
 ## Contenido y progreso
 
-- [ ] [00 — Funciones y variables](./00_funciones_variables/)
+- [ ] [00 — Fundamentos, funciones y variables](./00_fundamentos_funciones_variables/)
 - [ ] 01 — Condicionales
 - [ ] 02 — Bucles y colecciones
 - [ ] 03 — Excepciones
