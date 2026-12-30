@@ -160,6 +160,6 @@ if __name__ == "__main__":
 
 ## Scripts en esta carpeta
 
-- [`01_strings_io.py`](./01_strings.py) — Entrada de datos, limpieza de cadenas y *f-strings*.
+- [`01_strings.py`](./01_strings.py) — Entrada de datos, limpieza de cadenas y *f-strings*.
 - [`02_numeros_operadores.py`](./02_numeros_operadores.py) — Operadores aritméticos, redondeo y conversiones de base.
 - [`03_funciones_propias.py`](./03_funciones_propias.py) — Definición con `def`, parámetros por defecto, `return` y bloque `main()`.
